@@ -1,0 +1,6 @@
+{
+  "name": "FD Ladder & Analytics",
+  "description": "Analyze FD interest rates, simulate laddering investments, and project 5-year returns with TDS options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
